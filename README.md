@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hello all, welcome to my GitHub repository! I am currently a Cybersecurity and Secure Software Development student on the Coursera platform. 
+Hello all, welcome to my GitHub repository! I am currently a cybersecurity student in the Phoenix, AZ area. 
