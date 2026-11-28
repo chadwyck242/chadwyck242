@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Hello all, welcome to my GitHub repository! I am currently a cybersecurity student in the Phoenix, AZ area. 
+Hello all, welcome to my GitHub repository! I am currently learning network engineering and cyber security in the Phoenix, AZ area. 
