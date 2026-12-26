@@ -1,6 +1,6 @@
 # Hi, I'm Chad Sisk
 
-I'm transitioning into IT with a focus on **network operations, systems administration, and infrastructure security**. I combine a **Cisco CCNA** and the **CompTIA Trifecta (A+, Network+, Security+)** with over eight years of experience in healthcare supply chain operations, regulatory compliance, and secure access management.
+I'm transitioning into IT with a focus on network operations, systems administration, and infrastructure security. I bring over eight years of background in healthcare supply chain operations, regulatory compliance, and secure access management to building reliable, well-documented technical systems.
 
 ### Current Certifications
 <p align="left">
