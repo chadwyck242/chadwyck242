@@ -26,8 +26,35 @@ I'm transitioning into IT with a focus on network operations, systems administra
 - **IT Operations & Support:** Hardware & Software Troubleshooting, Endpoint Configuration, Incident & Ticket Management, System Documentation, Cross-Functional Stakeholder Communication, SOP Development
 
 ### Current Lab Focus
+
 - **Enterprise Network Topologies (Cisco Modeling Labs):** Building and troubleshooting multi-router/switch labs covering OSPF neighbor adjacencies, inter-VLAN routing, port-channel aggregation, and standard/extended ACLs.
 - **Hybrid Identity & Endpoint Administration:** Configuring local Active Directory domain services, group policies, and Entra ID / Microsoft 365 user lifecycle workflows.
+
+```mermaid
+flowchart LR
+    subgraph OnPrem["On-Premises & CML Lab Environment"]
+        direction TB
+        Core["Core L3 Switch<br/>(OSPF / Inter-VLAN / ACLs)"]
+        Access["Access Switches<br/>(VLANs / STP / EtherChannel)"]
+        AD["Windows Server<br/>(Active Directory & GPOs)"]
+        Endpoints["Windows / Linux Endpoints"]
+
+        Core <-->|Port-Channel Trunk| Access
+        Access --- AD
+        Access --- Endpoints
+    end
+
+    subgraph Cloud["Cloud & Automation"]
+        direction TB
+        Entra["Microsoft Entra ID<br/>& M365 Tenant"]
+        Scripts["Python & PowerShell<br/>Automation Scripts"]
+    end
+
+    AD <-->|Hybrid Identity Sync| Entra
+    Scripts -.->|SSH / API / WinRM| Core
+    Scripts -.->|User Lifecycle| AD
+```
+
 
 ### Background
 Before moving into IT, I spent over eight years in healthcare supply chain roles managing $4M+ in medical inventory, maintaining HIPAA/FDA audit readiness, securing restricted surgical storage, and managing vendor access controls. I currently work in high-volume customer-facing retail, reinforcing clear communication, incident de-escalation, and PCI DSS payment security every day.
