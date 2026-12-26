@@ -2,12 +2,21 @@
 
 I'm transitioning into IT with a focus on **network operations, systems administration, and infrastructure security**. I combine a **Cisco CCNA** and the **CompTIA Trifecta (A+, Network+, Security+)** with over eight years of experience in healthcare supply chain operations, regulatory compliance, and secure access management.
 
-### Certifications
-- **Cisco Certified Network Associate (CCNA)**
-- **CompTIA Security+**
-- **CompTIA Network+**
-- **CompTIA A+**
-- *(Verify credentials on [Credly](https://www.credly.com/users/chadwyck242))*
+### Current Certifications
+<p align="left">
+  <a href="https://www.credly.com/badges/0f54cd1a-cd27-4cd1-b893-5cb6231d8562/public_url" target="_blank" rel="noopener noreferrer">
+    <img src="https://images.credly.com/size/220x220/images/683783d8-eaac-4c37-a14d-11bd8a36321d/ccna_600.png" alt="Cisco CCNA" width="110" />
+  </a>
+  <a href="https://www.credly.com/badges/b9e7aeae-c747-4ed5-9a91-372d45424d0b/public_url" target="_blank" rel="noopener noreferrer">
+    <img src="https://images.credly.com/size/220x220/images/80d8a06a-c384-42bf-ad36-db81bce5adce/blob" alt="CompTIA Security+" width="110" />
+  </a>
+  <a href="https://www.credly.com/badges/01979266-6f1d-4308-8f2a-afd879806122/public_url" target="_blank" rel="noopener noreferrer">
+    <img src="https://images.credly.com/size/220x220/images/c70ba73e-3c8a-46fa-9d60-4a9af94ad662/blob" alt="CompTIA Network+" width="110" />
+  </a>
+  <a href="https://www.credly.com/badges/33dc7479-1e80-49ea-8f7f-ac472603dc49/public_url" target="_blank" rel="noopener noreferrer">
+    <img src="https://images.credly.com/size/220x220/images/f6d62c5d-1e1d-4de6-92ee-8dc8c80b1c7b/blob" alt="CompTIA A+" width="110" />
+  </a>
+</p>
 
 ### Core Technical Focus
 - **Networking & Infrastructure:** Network Troubleshooting, Routing and Switching (OSPF, VLANs, STP, EtherChannel, Inter-VLAN Routing), Subnetting and ACLs, TCP/IP, IPv4/IPv6, DNS, DHCP, NAT/PAT, Wireless and WLC fundamentals
